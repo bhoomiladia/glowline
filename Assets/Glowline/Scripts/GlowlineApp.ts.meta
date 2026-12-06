@@ -1,0 +1,69 @@
+- !<AssetImportMetadata/e248cabf-c687-44c5-a8f5-dd1ed2592b73>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> e8a11286-13ad-4ef1-982b-edf7287b7c0f
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> e8a11286-13ad-4ef1-982b-edf7287b7c0f
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 7c1631f1-73ac-451d-b124-029666a758c5
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/7c1631f1-73ac-451d-b124-029666a758c5>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 93d3855b-121c-48e6-99dc-17bdf87c13db
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    bulbMesh: false
+    glowMaterial: false
+    gradientMaterial: false
+    palette: false
+    roomVisuals: false
+    root: false
+    shoppingCard: false
+    wall: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - root: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      wall: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      roomVisuals: !<reference.RenderMeshVisual[]>
+        []
+      palette: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      shoppingCard: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      glowMaterial: !<reference.Material> 00000000-0000-0000-0000-000000000000
+      gradientMaterial: !<reference.Material> 00000000-0000-0000-0000-000000000000
+      bulbMesh: !<reference.RenderMesh> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - "// @input SceneObject root {\"hint\":\"Root of all Glowline content; re-anchored to the user's start pose\"}"
+    - '// @input SceneObject wall {"hint":"Stand-in wall (3 m x 2.5 m). Its +Z faces the user."}'
+    - '// @input Component.RenderMeshVisual[] roomVisuals {"hint":"Visuals dimmed by Lights off (wall and window frame)"}'
+    - // @input SceneObject palette
+    - // @input SceneObject shoppingCard
+    - // @input Asset.Material glowMaterial
+    - '// @input Asset.Material gradientMaterial {"hint":"Additive glow with Base Texture enabled (gradients, glow sprites)"}'
+    - // @input Asset.RenderMesh bulbMesh
